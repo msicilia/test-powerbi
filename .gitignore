@@ -1,0 +1,11 @@
+# Tauri build output
+tauri-dashboard/src-tauri/target/
+tauri-dashboard/dist/
+tauri-dashboard/node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated chart previews (keep Tauri icons and other source PNGs)
+preview_chart.png
